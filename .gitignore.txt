@@ -1,6 +1,0 @@
-__pycache__/
-*.pyc
-.env
-venv/
-.vscode/
-Book1.xlsx
